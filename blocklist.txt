@@ -1,2 +1,5 @@
 ||taboola.com.cn^
 ||taboola.com^
+||https://adclick.g.doubleclick.net
+||https://doubleclick.net
+||https://trc.taboola.com
